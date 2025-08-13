@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco de Talentos Nestlé - Programadores</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+
+        :root {
+            --primary-color: #00704a;
+            --secondary-color: #d12739;
+            --background-color: #f7f7f7;
+            --text-color: #333;
+            --light-gray: #eee;
+            --font-family: 'Roboto', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-family);
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+        }
+
+
+        .hero-banner {
+            background: var(--primary-color);
+            color: #fff;
+            text-align: center;
+            padding: 4rem 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .logo {
+            max-width: 150px;
+            margin-bottom: 1rem;
+        }
+
+        .hero-banner h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero-banner p {
+            font-size: 1.1rem;
+        }
+
+
+        .image-container, .form-section {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .image-container {
+            text-align: center;
+        }
+
+        .main-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .form-section {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .form-section h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+            text-align: center;
+        }
+
+        .talents-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            padding: 0.8rem;
+            border: 1px solid var(--light-gray);
+            border-radius: 4px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+        .submit-btn {
+            background-color: var(--secondary-color);
+            color: #fff;
+            padding: 1rem;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background-color: #a8202d;
+        }
+
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .hero-banner {
+                padding: 2rem 1rem;
+            }
+
+            .hero-banner h1 {
+                font-size: 2rem;
+            }
+
+            .hero-banner p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="hero-banner">
+        <div class="hero-content">
+            <img src="https://www.nestle.com.br/sites/default/files/2021-09/logo-nestle.png" alt="Logo da Nestlé" class="logo">
+            <h1>Banco de Talentos Nestlé</h1>
+            <p>Seja bem-vindo(a) ao Banco de Talentos da Nestlé. Estamos em busca de profissionais qualificados e apaixonados por tecnologia para compor nossa equipe de programadores. Sua jornada pode começar aqui. Inscreva-se e faça parte do nosso time de inovação!</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="image-container">
+            <img src="https://via.placeholder.com/600x400.png?text=Imagem+de+equipe+de+desenvolvedores" alt="Equipe de desenvolvedores" class="main-image">
+        </div>
+
+        <section class="form-section">
+            <h2>Formulário de Inscrição</h2>
+            <form action="https://formsubmit.co/luizaoliveiradev@gmail.com" method="POST" class="talents-form">
+                <div class="form-group">
+                    <label for="name">Nome Completo</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Telefone</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                
+                <div class="form-group">
+                    <label for="github">Link do GitHub ou Portfólio</label>
+                    <input type="url" id="github" name="github">
+                </div>
+
+                <div class="form-group">
+                    <label for="linkedin">Link do LinkedIn</label>
+                    <input type="url" id="linkedin" name="linkedin" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="resume">Anexe seu Currículo</label>
+                    <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="experience">Conte-nos sobre suas experiências e tecnologias que você domina:</label>
+                    <textarea id="experience" name="experience" rows="5" required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">Enviar Inscrição</button>
+            </form>
+        </section>
+    </main>
+    
+    </body>
+</html>
